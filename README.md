@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.seiyadev.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stack-dark.webp"><img src="images/stack-light.webp" width="448" alt="How I solve a problem. Think: what’s the problem, and who has it? Design: what’s the simplest solution that works? Build: which tool fits it best? Ship: did it really solve the problem?"></picture></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/seiyadev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/experience-dark.webp"><img src="images/experience-light.webp" width="352" alt="Experience. Rinlua, Co-founder and Software Engineer, 2026 to present. PERSIS, Software Engineer, 2024 to present. Freelance, Software Engineer, 2023 to 2026."></picture></a>
+  <a href="https://www.linkedin.com/in/seiyadev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/experience-dark.webp"><img src="images/experience-light.webp" width="352" alt="Experience. Rinlua, Founder and Software Engineer, 2026 to present. PERSIS, Software Engineer, 2024 to present. Freelance, Software Engineer, 2023 to present."></picture></a>
 </p>
 
 <p align="center">
